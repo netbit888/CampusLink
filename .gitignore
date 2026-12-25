@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.spec
+
+# 构建产物（发布走 GitHub Releases）
+dist/
+dist_build/
+build/pyinstaller/
+build/portable/
+
+# 本机旧入口与运行数据
+*.log
+*.lnk
+一键登录校园网.bat
+portal_dump.txt
+portal_api.txt
+config.json
+.env
